@@ -111,6 +111,11 @@
     "plankAndWireQuestion": "Relier avec la corde les 3 éléments qui assurent la cohérence d'un cours",
 	"plankAndWireAnswerFeedback": "4 - 5 - 9",
 	"plankAndWireAnswerFeedbackDesc": "Objectifs - Méthodes Pédagogiques - Evaluation",
+    "plankAndWireAnswer": [
+        "4",
+        "5",
+        "9"
+    ],
     "plankAndWireCorrectWords": [
         "Objectifs",
         "Méthodes Pédagogiques",

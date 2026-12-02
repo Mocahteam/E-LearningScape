@@ -103,6 +103,11 @@
     "plankAndWireQuestion": "Relier avec la corde les 3 idées fortes de l’informatique",
 	"plankAndWireAnswerFeedback": "256",
 	"plankAndWireAnswerFeedbackDesc": "Science du traitement de l'information",
+    "plankAndWireAnswer": [
+        "2",
+        "5",
+        "6"
+    ],
     "plankAndWireCorrectWords": [
         "Science",
         "Traitement",

@@ -56,6 +56,7 @@ public class GameContent {
     public string plankAndWireAnswerFeedback;
     public string plankAndWireAnswerFeedbackDesc;
     public string plankAndWireQuestion;
+    public List<string> plankAndWireAnswer;
     public string[] plankAndWireCorrectWords = new string[3];
     public List<string> plankAndWireCorrectNumbers;
     public string[] plankOtherWords = new string[10];

@@ -115,6 +115,11 @@
     "plankAndWireQuestion": "Relier avec la corde les 3 idées fortes de la classification",
 	"plankAndWireAnswerFeedback": "4 - 2 - 3",
 	"plankAndWireAnswerFeedbackDesc": "Fonction - Capacité - Participation",
+    "plankAndWireAnswer": [
+        "4",
+        "2",
+        "3"
+    ],
     "plankAndWireCorrectWords": [
         "Fonctions",
         "Capacité",

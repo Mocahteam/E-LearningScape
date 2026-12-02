@@ -472,7 +472,7 @@ public class LoadGameContent : FSystem {
                     break;
 
                 case "R1-Q2":
-                    loadIARQuestion(tmpGO, gameContent.plankAndWireCorrectNumbers);
+                    loadIARQuestion(tmpGO, gameContent.plankAndWireAnswer != null && gameContent.plankAndWireAnswer.Count > 0 ? gameContent.plankAndWireAnswer : gameContent.plankAndWireCorrectNumbers);
                     break;
 
                 case "R1-Q3":
